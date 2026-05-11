@@ -1,0 +1,4 @@
+auth0-site/
+ ├── index.html
+ ├── app.js
+ └── style.css (optional)
